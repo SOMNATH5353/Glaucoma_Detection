@@ -1,0 +1,39 @@
+# ============================
+# PYTHON ENVIRONMENT FILES
+# ============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+*.env
+
+# ============================
+# DATA FILES (TO BE IGNORED)
+# ============================
+data/full_fundus/
+data/masks_disc/
+data/masks_cup/
+data/train/
+data/test/
+data/val/
+
+# ============================
+# OUTPUT FILES (ONLY MASKS & IMAGES)
+# ============================
+outputs/masks_disc/
+outputs/masks_cup/
+outputs/*.png
+outputs/*.jpg
+outputs/*.jpeg
+
+# Keep final CDR CSV
+!outputs/cdr_values.csv
+
+# ============================
+# SYSTEM / MISC
+# ============================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
